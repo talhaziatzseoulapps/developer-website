@@ -1,0 +1,14 @@
+{
+  "name": "tz-seoul-apps",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TZ Seoul Apps marketing and support website",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --directory public",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
