@@ -1,7 +1,7 @@
 import { cp, rm, writeFile } from 'node:fs/promises';
 await rm('dist', { recursive: true, force: true });
 await cp('public', 'dist', { recursive: true });
-const origin = process.env.URL;
+const origin = process.env.SITE_URL || process.env.CF_PAGES_URL || process.env.URL;
 if (origin) {
   const base = new URL(origin).origin;
   const routes = ['', 'privacy-policy/', 'terms-of-service/', 'eula/', 'support/'];

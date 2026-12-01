@@ -24,11 +24,21 @@ npm run build
 - `/support/` — support email and FAQs
 - `/404.html` — not-found page
 
-## Publish on Netlify
+## Publish on Cloudflare Pages
 
-Import this GitHub repository into the intended Netlify team. `netlify.toml` provides the build command and `dist` publish directory. Each push to the production branch triggers a new deployment once Git integration is connected. The Netlify `URL` environment variable is used to generate sitemap.xml and robots.txt during deployment.
+Import `talhaziatzseoulapps/developer-website` with these settings:
 
-For a manual deploy, run `npm run check && npm run build`, then upload `dist` to Netlify.
+- Production branch: `main`
+- Framework preset: None
+- Build command: `npm run check && npm run build`
+- Build output directory: `dist`
+- Root directory: leave blank
+- Environment variable: `NODE_VERSION=22`
+- Set `SITE_URL` to the final production URL after creation, then redeploy for the production sitemap.
+
+The build accepts `SITE_URL`, falling back to `CF_PAGES_URL` on Cloudflare or `URL` on Netlify. Security headers are included in `public/_headers`. No backend, paid services or external packages are required. Git integration deploys future pushes automatically.
+
+For a direct upload, run `npm run check && npm run build` and upload `dist`. Git integration is preferred for automatic updates. The existing Netlify configuration is retained as an optional alternative.
 
 ## Content
 
