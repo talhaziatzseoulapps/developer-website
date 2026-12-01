@@ -8,3 +8,4 @@
 .hero-art{overflow:clip}
 nav,.footer-bottom nav,.motion-toggle,.back-link,.legal-layout aside nav,.legal-help,.support-note{font-size:14px}
 .value>p:last-child,.studio-copy,.contact-card p,.faq details p{font-size:16px}
+@media(min-width:801px){.legal-layout aside{max-height:calc(100vh - 70px);overflow-y:auto;padding-right:12px}}

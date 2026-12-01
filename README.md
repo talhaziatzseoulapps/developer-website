@@ -18,9 +18,9 @@ npm run build
 ## Pages
 
 - `/` — studio landing page
-- `/privacy-policy/` — website and support privacy policy
-- `/terms-of-service/` — website terms
-- `/eula/` — reference to Apple's official Standard EULA
+- `/privacy-policy/` — general privacy policy
+- `/terms-of-service/` — general service terms
+- `/eula/` — general application licensing terms and platform-license precedence
 - `/support/` — support email and FAQs
 - `/404.html` — not-found page
 
@@ -34,7 +34,7 @@ For a manual deploy, run `npm run check && npm run build`, then upload `dist` to
 
 Public support address: ziatalha96@gmail.com. Edit page HTML under `public` and shared assets under `public/assets`. Keep contact details consistent across the site.
 
-The privacy policy covers this website and support correspondence only. Before using a privacy URL for an individual App Store app, document that app's actual collection, SDKs, permissions, retention, children-related practices and deletion controls. Confirm legal operator details and regional requirements before using the documents for a specific app. The EULA page links Apple's Standard EULA, not a newly drafted custom app license.
+The legal pages adapt user-owned reference content for TZ Seoul Apps. All source app names, company identities, contact addresses and account URLs have been removed. Feature-specific statements are conditional; confirm each application's actual providers, data collection, retention, permissions, age eligibility and deletion controls before linking the policy from that application. Confirm the legal operator and any required regional details. The EULA page does not itself replace an App Store license; a custom App Store EULA needs separate platform configuration and applicable required terms.
 
 No app titles, screenshots, store links, ratings, downloads or affiliations have been invented. Add verified app listings when available.
 
