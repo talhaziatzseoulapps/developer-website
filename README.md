@@ -39,3 +39,17 @@ The legal pages adapt user-owned reference content for TZ Seoul Apps. All source
 No app titles, screenshots, store links, ratings, downloads or affiliations have been invented. Add verified app listings when available.
 
 Motion respects the operating-system reduced-motion preference, pauses while the page is hidden, and can be paused with the footer control. With JavaScript disabled, page content and navigation remain accessible.
+
+
+## App Store submission notes
+
+The website now explains subscription management, restore eligibility, refunds, permission withdrawal, and deletion requests. App Store downloads default to Apple's Standard EULA unless a custom EULA is supplied through App Store Connect. This avoids presenting the general website text as a fully configured custom App Store agreement.
+
+Before submission, verify each app's actual data categories, purposes, providers, sharing, retention periods and deletion behavior against this policy and its App Store privacy answers. Generic conditional wording alone is not a complete app-specific disclosure. Confirm the legal developer identity. If using a custom EULA, add the verified legal contact details and every required platform term before configuring it in App Store Connect.
+
+Apps with account creation must let users initiate deletion within the app; an email support link alone does not implement that requirement. Check consent before sharing personal data with third-party AI, tracking authorization where applicable, accurate permission prompts, and access to privacy/license links from the app and purchase screen. These behaviors were not verified by editing this website.
+
+Official references:
+- https://developer.apple.com/app-store/review/guidelines/#privacy
+- https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion
+- https://www.apple.com/legal/internet-services/itunes/dev/minterms/
