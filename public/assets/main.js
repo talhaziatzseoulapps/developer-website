@@ -29,3 +29,13 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
     observer.observe(element);
   }
 }
+
+if ('IntersectionObserver' in window) {
+  const motionObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      entry.target.classList.toggle('motion-offscreen', !entry.isIntersecting);
+    }
+  }, { rootMargin: '80px' });
+  document.querySelectorAll('.hero-art, .value-visual, .studio-band, .principles-strip')
+    .forEach(element => motionObserver.observe(element));
+}
